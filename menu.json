@@ -100,8 +100,8 @@
           "price": 0.5
         },
         {
-          "name": "Cookies",
-          "price": 0.5
+          "name": "Homemade Cookies",
+          "price": 1
         },
         {
           "name": "Sliders",
@@ -110,11 +110,6 @@
         {
           "name": "Pop Tart",
           "price": 1
-        },
-        {
-          "name": "Homemade Cookie",
-          "price": 0.5,
-          "hidden": true
         }
       ]
     }
